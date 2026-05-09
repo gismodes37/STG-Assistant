@@ -1,15 +1,52 @@
-# Logs
+# --- LOGS Y DEPURACIÓN ---
 *.log
 npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+logs
+*.log.*
 
-# OS Files
+# --- SISTEMA Y ARCHIVOS TEMPORALES ---
 .DS_Store
+.DS_Store?
+._*
 Thumbs.db
-
-# IDEs
-.vscode/
-.idea/
-
-# Local backup
+ehthumbs.db
+Desktop.ini
 *.bak
+*.tmp
+*.swp
+
+# --- DEPENDENCIAS Y ENTORNOS ---
+node_modules/
+jspm_packages/
+.env
+.env.local
+.env.*.local
+.venv/
+venv/
+env/
+
+# --- DOCKER ---
+.docker
+*.tar
+*.tar.gz
+
+# --- IDEs Y EDITORES ---
+.vscode/
+!.vscode/extensions.json
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.project
+.settings/
+.buildpath
+
+# --- ARCHIVOS DEL BOT ---
 preview_old.png
+artifacts/
+scratch/
+
