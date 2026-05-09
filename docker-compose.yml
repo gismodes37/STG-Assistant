@@ -1,0 +1,20 @@
+version: '3.8'
+
+services:
+  stg-assistant-bot:
+    build: .
+    container_name: stg_assistant_container
+    ports:
+      - "8093:80" # Mapeo del puerto solicitado 8093 al puerto 80 del contenedor
+    restart: unless-stopped
+    # Etiquetas útiles para identificación
+    labels:
+      - "project=PCSupport-STG"
+      - "component=AI-Bot"
+    # Red opcional (si se desea integrar con otros servicios en el futuro)
+    networks:
+      - stg-network
+
+networks:
+  stg-network:
+    driver: bridge

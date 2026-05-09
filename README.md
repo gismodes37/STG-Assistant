@@ -32,6 +32,18 @@ Si deseas ajustar la identidad visual del bot para que coincida con tu marca, pu
 }
 ```
 
+## 🐳 Despliegue con Docker
+
+Si prefieres ejecutar el asistente de forma aislada, puedes usar Docker:
+
+1. **Construir y levantar:**
+   ```bash
+   docker-compose up -d
+   ```
+2. **Acceder:**
+   El bot estará disponible en `http://localhost:8093`
+
 ---
 Desarrollado por **PCSupport-STG**
+
 
