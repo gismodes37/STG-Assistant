@@ -6,6 +6,8 @@ services:
     container_name: stg_assistant_container
     ports:
       - "8093:80" # Mapeo del puerto solicitado 8093 al puerto 80 del contenedor
+    volumes:
+      - ./:/usr/share/nginx/html # Montar directorio local para ver cambios en tiempo real
     restart: unless-stopped
     # Etiquetas útiles para identificación
     labels:
